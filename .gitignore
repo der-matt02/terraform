@@ -1,0 +1,32 @@
+# ============================================================
+# .gitignore — Proyecto Terraform TechUStart
+# Evita subir credenciales, estado y archivos locales.
+# ============================================================
+
+# Estado de Terraform (CONTIENE SECRETOS: llave SSH privada) — NUNCA subir
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Directorio de plugins/proveedores descargados
+.terraform/
+.terraform.tfstate.lock.info
+
+# Archivos de variables con posibles secretos
+*.tfvars
+*.tfvars.json
+!example.tfvars
+
+# Planes guardados
+*.tfplan
+tfplan
+
+# Logs de despliegue (pueden contener datos sensibles)
+apply-azure.log
+crash.log
+crash.*.log
+
+# Llaves SSH
+*.pem
+id_rsa
+id_rsa.pub
