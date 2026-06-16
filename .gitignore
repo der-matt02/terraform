@@ -23,6 +23,7 @@ tfplan
 
 # Logs de despliegue (pueden contener datos sensibles)
 apply-azure.log
+destroy-azure.log
 crash.log
 crash.*.log
 
