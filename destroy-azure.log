@@ -1,0 +1,294 @@
+tls_private_key.ssh: Refreshing state... [id=e700176204b925ab89688c88be76ebe9b880c421]
+azurerm_resource_group.rg: Refreshing state... [id=/subscriptions/a0d61beb-366e-488c-a0db-61f94cc43c2c/resourceGroups/rg-techustart-dev]
+azurerm_public_ip.public_ip: Refreshing state... [id=/subscriptions/a0d61beb-366e-488c-a0db-61f94cc43c2c/resourceGroups/rg-techustart-dev/providers/Microsoft.Network/publicIPAddresses/pip-techustart]
+azurerm_network_security_group.nsg: Refreshing state... [id=/subscriptions/a0d61beb-366e-488c-a0db-61f94cc43c2c/resourceGroups/rg-techustart-dev/providers/Microsoft.Network/networkSecurityGroups/nsg-techustart]
+azurerm_virtual_network.vnet: Refreshing state... [id=/subscriptions/a0d61beb-366e-488c-a0db-61f94cc43c2c/resourceGroups/rg-techustart-dev/providers/Microsoft.Network/virtualNetworks/vnet-techustart]
+azurerm_subnet.subnet: Refreshing state... [id=/subscriptions/a0d61beb-366e-488c-a0db-61f94cc43c2c/resourceGroups/rg-techustart-dev/providers/Microsoft.Network/virtualNetworks/vnet-techustart/subnets/subnet-techustart]
+azurerm_network_interface.nic: Refreshing state... [id=/subscriptions/a0d61beb-366e-488c-a0db-61f94cc43c2c/resourceGroups/rg-techustart-dev/providers/Microsoft.Network/networkInterfaces/nic-techustart]
+azurerm_network_interface_security_group_association.nic_nsg: Refreshing state... [id=/subscriptions/a0d61beb-366e-488c-a0db-61f94cc43c2c/resourceGroups/rg-techustart-dev/providers/Microsoft.Network/networkInterfaces/nic-techustart|/subscriptions/a0d61beb-366e-488c-a0db-61f94cc43c2c/resourceGroups/rg-techustart-dev/providers/Microsoft.Network/networkSecurityGroups/nsg-techustart]
+azurerm_linux_virtual_machine.vm: Refreshing state... [id=/subscriptions/a0d61beb-366e-488c-a0db-61f94cc43c2c/resourceGroups/rg-techustart-dev/providers/Microsoft.Compute/virtualMachines/vm-techustart-dev]
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  - destroy
+
+Terraform will perform the following actions:
+
+  # azurerm_linux_virtual_machine.vm will be destroyed
+  - resource "azurerm_linux_virtual_machine" "vm" {
+      - admin_username                                         = "azureuser" -> null
+      - allow_extension_operations                             = true -> null
+      - bypass_platform_safety_checks_on_user_schedule_enabled = false -> null
+      - computer_name                                          = "vm-techustart-dev" -> null
+      - custom_data                                            = (sensitive value) -> null
+      - disable_password_authentication                        = true -> null
+      - encryption_at_host_enabled                             = false -> null
+      - extensions_time_budget                                 = "PT1H30M" -> null
+      - id                                                     = "/subscriptions/a0d61beb-366e-488c-a0db-61f94cc43c2c/resourceGroups/rg-techustart-dev/providers/Microsoft.Compute/virtualMachines/vm-techustart-dev" -> null
+      - location                                               = "centralus" -> null
+      - max_bid_price                                          = -1 -> null
+      - name                                                   = "vm-techustart-dev" -> null
+      - network_interface_ids                                  = [
+          - "/subscriptions/a0d61beb-366e-488c-a0db-61f94cc43c2c/resourceGroups/rg-techustart-dev/providers/Microsoft.Network/networkInterfaces/nic-techustart",
+        ] -> null
+      - os_managed_disk_id                                     = "/subscriptions/a0d61beb-366e-488c-a0db-61f94cc43c2c/resourceGroups/rg-techustart-dev/providers/Microsoft.Compute/disks/vm-techustart-dev_disk1_7b48e45cc8b542ceafa2c7fb5bae30fd" -> null
+      - patch_assessment_mode                                  = "ImageDefault" -> null
+      - patch_mode                                             = "ImageDefault" -> null
+      - platform_fault_domain                                  = -1 -> null
+      - priority                                               = "Regular" -> null
+      - private_ip_address                                     = "10.0.1.4" -> null
+      - private_ip_addresses                                   = [
+          - "10.0.1.4",
+        ] -> null
+      - provision_vm_agent                                     = true -> null
+      - public_ip_address                                      = "52.242.240.222" -> null
+      - public_ip_addresses                                    = [
+          - "52.242.240.222",
+        ] -> null
+      - resource_group_name                                    = "rg-techustart-dev" -> null
+      - secure_boot_enabled                                    = false -> null
+      - size                                                   = "Standard_D2s_v3" -> null
+      - tags                                                   = {} -> null
+      - virtual_machine_id                                     = "8eac48bf-b09f-4c22-91ee-f6cdbb4d7378" -> null
+      - vm_agent_platform_updates_enabled                      = false -> null
+      - vtpm_enabled                                           = false -> null
+        # (14 unchanged attributes hidden)
+
+      - admin_ssh_key {
+          - public_key = <<-EOT
+                ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQC9N3p7JLR+ihpX6emn68jaGGtTam5gly/SK0O12w8UlUGj8pH03mjz0QCcp05TWJDnepq4lQPtiHBLYQTN7nJofNKCsq0NbLOFFAkokUHcbZe19hARkTeY/opMPFn8sIGk6E1/XUHdg5BKN4UFxNHHgOu5nzaCVU0PO/bkRTprW/DUtdV4IMzYqt0XyVXPa914G3KDpKfr6kCPOjUozQIzVF3mh1FhKAB50+zxOtb1P3vVKd5avTM6kk+smrjxfpBDYNkixivcs/vi4QmIFnBIySHj7z6Il2OLesxavsNPQTsjrV75KpS3zfZMS6bz1h/uQl0VH4Gk7KU98zFWFvQMWJHjhhlz31B05yahYJKCOB1bRb9jOZTGgsnzLy1BENpS6GjUcsn/X3lhGuJ9+et5ccyRZjwTbqd3CxdHGb7+F0gm/wnBFYqw1or0iozbjLX7gqGB9euhkWhMuBOZ0KnDguZYBB0HYY1s6nTkjw6SPrrt4MqBRWwllvbC6dsKgd33uP2lDGR9jWBIREHGBMdj0JyM5ZPk5xD3zOE9ATNNSOl6kA7Ohl3AlbCcMsgpIUyqPsnoOx5M4ythzcqqJSMJtW9rdx8i5BzdJZVVR5sHgg4v0NAQlSIMZTNZ8XR5UDgO5cWu/elqeZyJ2PwdG/Lri8UHvlvhWYXnk1HhIOt+Lw==
+            EOT -> null
+          - username   = "azureuser" -> null
+        }
+
+      - os_disk {
+          - caching                          = "ReadWrite" -> null
+          - disk_size_gb                     = 30 -> null
+          - id                               = "/subscriptions/a0d61beb-366e-488c-a0db-61f94cc43c2c/resourceGroups/rg-techustart-dev/providers/Microsoft.Compute/disks/vm-techustart-dev_disk1_7b48e45cc8b542ceafa2c7fb5bae30fd" -> null
+          - name                             = "vm-techustart-dev_disk1_7b48e45cc8b542ceafa2c7fb5bae30fd" -> null
+          - storage_account_type             = "Standard_LRS" -> null
+          - write_accelerator_enabled        = false -> null
+            # (3 unchanged attributes hidden)
+        }
+
+      - source_image_reference {
+          - offer     = "0001-com-ubuntu-server-jammy" -> null
+          - publisher = "Canonical" -> null
+          - sku       = "22_04-lts" -> null
+          - version   = "latest" -> null
+        }
+    }
+
+  # azurerm_network_interface.nic will be destroyed
+  - resource "azurerm_network_interface" "nic" {
+      - accelerated_networking_enabled = false -> null
+      - applied_dns_servers            = [] -> null
+      - dns_servers                    = [] -> null
+      - id                             = "/subscriptions/a0d61beb-366e-488c-a0db-61f94cc43c2c/resourceGroups/rg-techustart-dev/providers/Microsoft.Network/networkInterfaces/nic-techustart" -> null
+      - internal_domain_name_suffix    = "ueke23aoqlkedis20kjoxz0d3a.gx.internal.cloudapp.net" -> null
+      - ip_forwarding_enabled          = false -> null
+      - location                       = "centralus" -> null
+      - mac_address                    = "70-A8-A5-6B-30-23" -> null
+      - name                           = "nic-techustart" -> null
+      - private_ip_address             = "10.0.1.4" -> null
+      - private_ip_addresses           = [
+          - "10.0.1.4",
+        ] -> null
+      - resource_group_name            = "rg-techustart-dev" -> null
+      - tags                           = {} -> null
+      - virtual_machine_id             = "/subscriptions/a0d61beb-366e-488c-a0db-61f94cc43c2c/resourceGroups/rg-techustart-dev/providers/Microsoft.Compute/virtualMachines/vm-techustart-dev" -> null
+        # (4 unchanged attributes hidden)
+
+      - ip_configuration {
+          - name                                               = "ipconfig-techustart" -> null
+          - primary                                            = true -> null
+          - private_ip_address                                 = "10.0.1.4" -> null
+          - private_ip_address_allocation                      = "Dynamic" -> null
+          - private_ip_address_version                         = "IPv4" -> null
+          - public_ip_address_id                               = "/subscriptions/a0d61beb-366e-488c-a0db-61f94cc43c2c/resourceGroups/rg-techustart-dev/providers/Microsoft.Network/publicIPAddresses/pip-techustart" -> null
+          - subnet_id                                          = "/subscriptions/a0d61beb-366e-488c-a0db-61f94cc43c2c/resourceGroups/rg-techustart-dev/providers/Microsoft.Network/virtualNetworks/vnet-techustart/subnets/subnet-techustart" -> null
+            # (1 unchanged attribute hidden)
+        }
+    }
+
+  # azurerm_network_interface_security_group_association.nic_nsg will be destroyed
+  - resource "azurerm_network_interface_security_group_association" "nic_nsg" {
+      - id                        = "/subscriptions/a0d61beb-366e-488c-a0db-61f94cc43c2c/resourceGroups/rg-techustart-dev/providers/Microsoft.Network/networkInterfaces/nic-techustart|/subscriptions/a0d61beb-366e-488c-a0db-61f94cc43c2c/resourceGroups/rg-techustart-dev/providers/Microsoft.Network/networkSecurityGroups/nsg-techustart" -> null
+      - network_interface_id      = "/subscriptions/a0d61beb-366e-488c-a0db-61f94cc43c2c/resourceGroups/rg-techustart-dev/providers/Microsoft.Network/networkInterfaces/nic-techustart" -> null
+      - network_security_group_id = "/subscriptions/a0d61beb-366e-488c-a0db-61f94cc43c2c/resourceGroups/rg-techustart-dev/providers/Microsoft.Network/networkSecurityGroups/nsg-techustart" -> null
+    }
+
+  # azurerm_network_security_group.nsg will be destroyed
+  - resource "azurerm_network_security_group" "nsg" {
+      - id                  = "/subscriptions/a0d61beb-366e-488c-a0db-61f94cc43c2c/resourceGroups/rg-techustart-dev/providers/Microsoft.Network/networkSecurityGroups/nsg-techustart" -> null
+      - location            = "centralus" -> null
+      - name                = "nsg-techustart" -> null
+      - resource_group_name = "rg-techustart-dev" -> null
+      - security_rule       = [
+          - {
+              - access                                     = "Allow"
+              - destination_address_prefix                 = "*"
+              - destination_address_prefixes               = []
+              - destination_application_security_group_ids = []
+              - destination_port_range                     = "80"
+              - destination_port_ranges                    = []
+              - direction                                  = "Inbound"
+              - name                                       = "Permitir-HTTP"
+              - priority                                   = 100
+              - protocol                                   = "Tcp"
+              - source_address_prefix                      = "*"
+              - source_address_prefixes                    = []
+              - source_application_security_group_ids      = []
+              - source_port_range                          = "*"
+              - source_port_ranges                         = []
+                # (1 unchanged attribute hidden)
+            },
+        ] -> null
+      - tags                = {} -> null
+    }
+
+  # azurerm_public_ip.public_ip will be destroyed
+  - resource "azurerm_public_ip" "public_ip" {
+      - allocation_method       = "Static" -> null
+      - ddos_protection_mode    = "VirtualNetworkInherited" -> null
+      - id                      = "/subscriptions/a0d61beb-366e-488c-a0db-61f94cc43c2c/resourceGroups/rg-techustart-dev/providers/Microsoft.Network/publicIPAddresses/pip-techustart" -> null
+      - idle_timeout_in_minutes = 4 -> null
+      - ip_address              = "52.242.240.222" -> null
+      - ip_tags                 = {} -> null
+      - ip_version              = "IPv4" -> null
+      - location                = "centralus" -> null
+      - name                    = "pip-techustart" -> null
+      - resource_group_name     = "rg-techustart-dev" -> null
+      - sku                     = "Standard" -> null
+      - sku_tier                = "Regional" -> null
+      - tags                    = {} -> null
+      - zones                   = [] -> null
+        # (5 unchanged attributes hidden)
+    }
+
+  # azurerm_resource_group.rg will be destroyed
+  - resource "azurerm_resource_group" "rg" {
+      - id         = "/subscriptions/a0d61beb-366e-488c-a0db-61f94cc43c2c/resourceGroups/rg-techustart-dev" -> null
+      - location   = "centralus" -> null
+      - name       = "rg-techustart-dev" -> null
+      - tags       = {} -> null
+        # (1 unchanged attribute hidden)
+    }
+
+  # azurerm_subnet.subnet will be destroyed
+  - resource "azurerm_subnet" "subnet" {
+      - address_prefixes                              = [
+          - "10.0.1.0/24",
+        ] -> null
+      - default_outbound_access_enabled               = true -> null
+      - id                                            = "/subscriptions/a0d61beb-366e-488c-a0db-61f94cc43c2c/resourceGroups/rg-techustart-dev/providers/Microsoft.Network/virtualNetworks/vnet-techustart/subnets/subnet-techustart" -> null
+      - name                                          = "subnet-techustart" -> null
+      - private_endpoint_network_policies             = "Disabled" -> null
+      - private_link_service_network_policies_enabled = true -> null
+      - resource_group_name                           = "rg-techustart-dev" -> null
+      - service_endpoint_policy_ids                   = [] -> null
+      - service_endpoints                             = [] -> null
+      - virtual_network_name                          = "vnet-techustart" -> null
+        # (1 unchanged attribute hidden)
+    }
+
+  # azurerm_virtual_network.vnet will be destroyed
+  - resource "azurerm_virtual_network" "vnet" {
+      - address_space                  = [
+          - "10.0.0.0/16",
+        ] -> null
+      - dns_servers                    = [] -> null
+      - flow_timeout_in_minutes        = 0 -> null
+      - guid                           = "744e14a1-820e-41d4-a25c-d292ebe743e8" -> null
+      - id                             = "/subscriptions/a0d61beb-366e-488c-a0db-61f94cc43c2c/resourceGroups/rg-techustart-dev/providers/Microsoft.Network/virtualNetworks/vnet-techustart" -> null
+      - location                       = "centralus" -> null
+      - name                           = "vnet-techustart" -> null
+      - private_endpoint_vnet_policies = "Disabled" -> null
+      - resource_group_name            = "rg-techustart-dev" -> null
+      - subnet                         = [
+          - {
+              - address_prefixes                              = [
+                  - "10.0.1.0/24",
+                ]
+              - default_outbound_access_enabled               = true
+              - delegation                                    = []
+              - id                                            = "/subscriptions/a0d61beb-366e-488c-a0db-61f94cc43c2c/resourceGroups/rg-techustart-dev/providers/Microsoft.Network/virtualNetworks/vnet-techustart/subnets/subnet-techustart"
+              - name                                          = "subnet-techustart"
+              - private_endpoint_network_policies             = "Disabled"
+              - private_link_service_network_policies_enabled = true
+              - service_endpoint_policy_ids                   = []
+              - service_endpoints                             = []
+                # (2 unchanged attributes hidden)
+            },
+        ] -> null
+      - tags                           = {} -> null
+        # (2 unchanged attributes hidden)
+    }
+
+  # tls_private_key.ssh will be destroyed
+  - resource "tls_private_key" "ssh" {
+      - algorithm                     = "RSA" -> null
+      - ecdsa_curve                   = "P224" -> null
+      - id                            = "e700176204b925ab89688c88be76ebe9b880c421" -> null
+      - private_key_openssh           = (sensitive value) -> null
+      - private_key_pem               = (sensitive value) -> null
+      - private_key_pem_pkcs8         = (sensitive value) -> null
+      - public_key_fingerprint_md5    = "42:34:fd:ca:eb:4a:0e:26:bd:85:33:14:a1:52:7f:2a" -> null
+      - public_key_fingerprint_sha256 = "SHA256:mXWZy5a8EOyHWVfuorKWYjXFYP8PFyZ80uIbsjGrQcE" -> null
+      - public_key_openssh            = <<-EOT
+            ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQC9N3p7JLR+ihpX6emn68jaGGtTam5gly/SK0O12w8UlUGj8pH03mjz0QCcp05TWJDnepq4lQPtiHBLYQTN7nJofNKCsq0NbLOFFAkokUHcbZe19hARkTeY/opMPFn8sIGk6E1/XUHdg5BKN4UFxNHHgOu5nzaCVU0PO/bkRTprW/DUtdV4IMzYqt0XyVXPa914G3KDpKfr6kCPOjUozQIzVF3mh1FhKAB50+zxOtb1P3vVKd5avTM6kk+smrjxfpBDYNkixivcs/vi4QmIFnBIySHj7z6Il2OLesxavsNPQTsjrV75KpS3zfZMS6bz1h/uQl0VH4Gk7KU98zFWFvQMWJHjhhlz31B05yahYJKCOB1bRb9jOZTGgsnzLy1BENpS6GjUcsn/X3lhGuJ9+et5ccyRZjwTbqd3CxdHGb7+F0gm/wnBFYqw1or0iozbjLX7gqGB9euhkWhMuBOZ0KnDguZYBB0HYY1s6nTkjw6SPrrt4MqBRWwllvbC6dsKgd33uP2lDGR9jWBIREHGBMdj0JyM5ZPk5xD3zOE9ATNNSOl6kA7Ohl3AlbCcMsgpIUyqPsnoOx5M4ythzcqqJSMJtW9rdx8i5BzdJZVVR5sHgg4v0NAQlSIMZTNZ8XR5UDgO5cWu/elqeZyJ2PwdG/Lri8UHvlvhWYXnk1HhIOt+Lw==
+        EOT -> null
+      - public_key_pem                = <<-EOT
+            -----BEGIN PUBLIC KEY-----
+            MIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAvTd6eyS0fooaV+npp+vI
+            2hhrU2puYJcv0itDtdsPFJVBo/KR9N5o89EAnKdOU1iQ53qauJUD7YhwS2EEze5y
+            aHzSgrKtDWyzhRQJKJFB3G2XtfYQEZE3mP6KTDxZ/LCBpOhNf11B3YOQSjeFBcTR
+            x4DruZ82glVNDzv25EU6a1vw1LXVeCDM2KrdF8lVz2vdeBtyg6Sn6+pAjzo1KM0C
+            M1Rd5odRYSgAedPs8TrW9T971SneWr0zOpJPrJq48X6QQ2DZIsYr3LP74uEJiBZw
+            SMkh4+8+iJdji3rMWr7DT0E7I61e+SqUt832TEum89Yf7kJdFR+BpOylPfMxVhb0
+            DFiR44YZc99QdOcmoWCSgjgdW0W/YzmUxoLJ8y8tQRDaUuho1HLJ/195YRriffnr
+            eXHMkWY8E26ndwsXRxm+/hdIJv8JwRWKsNaK9IqM24y1+4KhgfXroZFoTLgTmdCp
+            w4LmWAQdB2GNbOp05I8Okj667eDKgUVsJZb2wunbCoHd97j9pQxkfY1gSERBxgTH
+            Y9CcjOWT5OcQ98zhPQEzTUjpepAOzoZdwJWwnDLIKSFMqj7J6DseTOMrYc3KqiUj
+            CbVva3cfIuQc3SWVVUebB4IOL9DQEJUiDGUzWfF0eVA4DuXFrv3panmcidj8HRvy
+            64vFB75b4VmF55NR4SDrfi8CAwEAAQ==
+            -----END PUBLIC KEY-----
+        EOT -> null
+      - rsa_bits                      = 4096 -> null
+    }
+
+Plan: 0 to add, 0 to change, 9 to destroy.
+
+Changes to Outputs:
+  - direccion_ip_publica = "52.242.240.222" -> null
+  - llave_privada_ssh    = (sensitive value) -> null
+azurerm_network_interface_security_group_association.nic_nsg: Destroying... [id=/subscriptions/a0d61beb-366e-488c-a0db-61f94cc43c2c/resourceGroups/rg-techustart-dev/providers/Microsoft.Network/networkInterfaces/nic-techustart|/subscriptions/a0d61beb-366e-488c-a0db-61f94cc43c2c/resourceGroups/rg-techustart-dev/providers/Microsoft.Network/networkSecurityGroups/nsg-techustart]
+azurerm_linux_virtual_machine.vm: Destroying... [id=/subscriptions/a0d61beb-366e-488c-a0db-61f94cc43c2c/resourceGroups/rg-techustart-dev/providers/Microsoft.Compute/virtualMachines/vm-techustart-dev]
+azurerm_network_interface_security_group_association.nic_nsg: Destruction complete after 4s
+azurerm_network_security_group.nsg: Destroying... [id=/subscriptions/a0d61beb-366e-488c-a0db-61f94cc43c2c/resourceGroups/rg-techustart-dev/providers/Microsoft.Network/networkSecurityGroups/nsg-techustart]
+azurerm_linux_virtual_machine.vm: Still destroying... [id=/subscriptions/a0d61beb-366e-488c-a0db-...pute/virtualMachines/vm-techustart-dev, 00m10s elapsed]
+azurerm_network_security_group.nsg: Still destroying... [id=/subscriptions/a0d61beb-366e-488c-a0db-...k/networkSecurityGroups/nsg-techustart, 00m10s elapsed]
+azurerm_network_security_group.nsg: Destruction complete after 11s
+azurerm_linux_virtual_machine.vm: Still destroying... [id=/subscriptions/a0d61beb-366e-488c-a0db-...pute/virtualMachines/vm-techustart-dev, 00m20s elapsed]
+azurerm_linux_virtual_machine.vm: Still destroying... [id=/subscriptions/a0d61beb-366e-488c-a0db-...pute/virtualMachines/vm-techustart-dev, 00m30s elapsed]
+azurerm_linux_virtual_machine.vm: Destruction complete after 35s
+azurerm_network_interface.nic: Destroying... [id=/subscriptions/a0d61beb-366e-488c-a0db-61f94cc43c2c/resourceGroups/rg-techustart-dev/providers/Microsoft.Network/networkInterfaces/nic-techustart]
+tls_private_key.ssh: Destroying... [id=e700176204b925ab89688c88be76ebe9b880c421]
+tls_private_key.ssh: Destruction complete after 0s
+azurerm_network_interface.nic: Still destroying... [id=/subscriptions/a0d61beb-366e-488c-a0db-...twork/networkInterfaces/nic-techustart, 00m10s elapsed]
+azurerm_network_interface.nic: Destruction complete after 12s
+azurerm_subnet.subnet: Destroying... [id=/subscriptions/a0d61beb-366e-488c-a0db-61f94cc43c2c/resourceGroups/rg-techustart-dev/providers/Microsoft.Network/virtualNetworks/vnet-techustart/subnets/subnet-techustart]
+azurerm_public_ip.public_ip: Destroying... [id=/subscriptions/a0d61beb-366e-488c-a0db-61f94cc43c2c/resourceGroups/rg-techustart-dev/providers/Microsoft.Network/publicIPAddresses/pip-techustart]
+azurerm_subnet.subnet: Still destroying... [id=/subscriptions/a0d61beb-366e-488c-a0db-...t-techustart/subnets/subnet-techustart, 00m10s elapsed]
+azurerm_public_ip.public_ip: Still destroying... [id=/subscriptions/a0d61beb-366e-488c-a0db-...twork/publicIPAddresses/pip-techustart, 00m10s elapsed]
+azurerm_public_ip.public_ip: Destruction complete after 11s
+azurerm_subnet.subnet: Destruction complete after 11s
+azurerm_virtual_network.vnet: Destroying... [id=/subscriptions/a0d61beb-366e-488c-a0db-61f94cc43c2c/resourceGroups/rg-techustart-dev/providers/Microsoft.Network/virtualNetworks/vnet-techustart]
+azurerm_virtual_network.vnet: Still destroying... [id=/subscriptions/a0d61beb-366e-488c-a0db-...etwork/virtualNetworks/vnet-techustart, 00m10s elapsed]
+azurerm_virtual_network.vnet: Destruction complete after 12s
+azurerm_resource_group.rg: Destroying... [id=/subscriptions/a0d61beb-366e-488c-a0db-61f94cc43c2c/resourceGroups/rg-techustart-dev]
+azurerm_resource_group.rg: Still destroying... [id=/subscriptions/a0d61beb-366e-488c-a0db-...43c2c/resourceGroups/rg-techustart-dev, 00m10s elapsed]
+azurerm_resource_group.rg: Still destroying... [id=/subscriptions/a0d61beb-366e-488c-a0db-...43c2c/resourceGroups/rg-techustart-dev, 00m20s elapsed]
+azurerm_resource_group.rg: Destruction complete after 22s
+
+Destroy complete! Resources: 9 destroyed.

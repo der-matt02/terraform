@@ -3,6 +3,7 @@
 **Asignatura:** Procesos de Software
 **Tema:** Infraestructura como Código (IaC) con Terraform sobre Microsoft Azure
 **Autor:** Mathew Baquero — Universidad de Las Américas (UDLA)
+**Repositorio:** "https://github.com/der-matt02/terraform"
 
 ---
 

@@ -30,3 +30,6 @@ crash.*.log
 *.pem
 id_rsa
 id_rsa.pub
+
+# El Word se arma localmente (con imagenes), no se versiona
+DOCUMENTACION.docx
