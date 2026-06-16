@@ -47,7 +47,6 @@ Se inicia sesión en el **Portal de Azure** (https://portal.azure.com) con la
 cuenta institucional y se comprueba que existe una suscripción activa
 **Azure for Students** con rol *Owner*.
 
-*(Verificación previa; sin captura.)*
 
 ---
 
@@ -68,7 +67,6 @@ az version
 terraform -version
 ```
 
-*(Paso de instalación; sin captura.)*
 
 ---
 
@@ -84,7 +82,6 @@ Se selecciona la suscripción **Azure for Students**. Terraform usará
 automáticamente estas credenciales (autenticación vía Azure CLI), por lo que
 **no es necesario crear claves ni secretos adicionales**.
 
-*(Autenticación; sin captura.)*
 
 ---
 
@@ -95,7 +92,7 @@ Definimos dos variables con valores por defecto, tal como pide el enunciado:
 - `azure_region` → `"eastus"` (Este de EE. UU.)
 - `tamano_vm` → `"Standard_B1s"` (tamaño económico / capa gratuita)
 
-> 📷 **Imagen 1:** Contenido del archivo `variables.tf` en el editor.
+> 📷 **Captura 1:** Contenido del archivo `variables.tf` en el editor.
 
 **Código completo de `variables.tf`:**
 
@@ -127,7 +124,7 @@ provider con `features {}`, grupo de recursos, red (VNet, subred, IP pública),
 NSG con la regla del puerto 80, interfaz de red, la generación de la llave SSH,
 la VM Linux Ubuntu con `custom_data`, y el `output` de la IP pública.
 
-> 📷 **Imagen 2:** Captura de la parte final de `main.tf` (VM Ubuntu, `custom_data`
+> 📷 **Captura 2:** Parte final de `main.tf` (VM Ubuntu, `custom_data`
 > con Apache y el `output` de la IP pública). El archivo completo se incluye a
 > continuación en texto, ya que es muy largo para una sola captura.
 
@@ -326,7 +323,6 @@ Descarga los proveedores `azurerm` y `tls`:
 terraform init
 ```
 
-*(Salida de comando; sin captura.)*
 
 ---
 
@@ -340,8 +336,6 @@ terraform plan
 `validate` confirma *"Success! The configuration is valid."* y `plan` muestra
 **"Plan: 9 to add, 0 to change, 0 to destroy"** (los 9 recursos a crear).
 
-*(Salida de comando; sin captura.)*
-
 ---
 
 ### Paso 8 — Desplegar la infraestructura
@@ -353,8 +347,6 @@ terraform apply -auto-approve
 Resultado: **"Apply complete! Resources: 9 added"** y el `output` con la
 **IP pública** asignada a la VM.
 
-*(Salida de comando; sin captura. La evidencia del despliegue se ve en las
-imágenes del portal y del navegador más abajo.)*
 
 #### ⚠️ Nota sobre la suscripción Azure for Students (importante)
 
@@ -397,7 +389,7 @@ desplegados:
 | `vnet-techustart` | Red virtual |
 | `vm-techustart-dev_disk1_…` | Disco del sistema operativo |
 
-> 📷 **Imagen 3:** Portal de Azure mostrando el grupo de recursos
+> 📷 **Captura 3:** Portal de Azure mostrando el grupo de recursos
 > `rg-techustart-dev` con todos los recursos creados.
 
 ---
@@ -414,7 +406,7 @@ En este despliegue, la IP asignada fue **`52.242.240.222`**, y el servidor
 respondió **HTTP 200** con la cabecera `Server: Apache/2.4.52 (Ubuntu)`,
 mostrando la página por defecto **"Apache2 Ubuntu Default Page"**.
 
-> 📷 **Imagen 4:** Navegador mostrando la página de Apache funcionando desde la
+> 📷 **Captura 4:** Navegador mostrando la página de Apache funcionando desde la
 > IP pública real de la VM en Azure (`http://52.242.240.222`).
 
 ---
@@ -429,7 +421,6 @@ terraform destroy -auto-approve `
   -var="tamano_vm=Standard_D2s_v3"
 ```
 
-*(Limpieza; sin captura.)*
 
 ---
 
@@ -450,9 +441,9 @@ respuesta HTTP 200 con cabecera Apache, contenido correcto e idempotencia).
 
 Resultado: **8 PASS / 0 FAIL — "TODO CORRECTO - sin errores."**
 
-> 📷 **Imagen 5:** `terraform validate` (Success) del script de Azure.
-> 📷 **Imagen 6:** Navegador mostrando la demo en `http://localhost:8080`.
-> 📷 **Imagen 7:** `test.ps1` mostrando los 8 tests en PASS y el resumen final.
+> 📷 **Captura 5:** `terraform validate` (Success) del script de Azure.
+> 📷 **Captura 6:** Navegador mostrando la demo en `http://localhost:8080`.
+> 📷 **Captura 7:** `test.ps1` mostrando los 8 tests en PASS y el resumen final.
 
 ---
 
